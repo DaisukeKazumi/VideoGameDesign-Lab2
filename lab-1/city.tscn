@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://4tld5tv4itql"]
+
+[ext_resource type="Texture2D" uid="uid://dcfhudugmx016" path="res://sprite 2D images/building.png" id="1_f7cmv"]
+
+[node name="Sprite2D" type="Sprite2D"]
+position = Vector2(187.00002, 554)
+scale = Vector2(0.36999997, 0.3441501)
+texture = ExtResource("1_f7cmv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1034.8486, -3.7017026)
+texture = ExtResource("1_f7cmv")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D"]
+position = Vector2(1030.1067, -13.160895)
+texture = ExtResource("1_f7cmv")

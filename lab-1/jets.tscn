@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://q2x5we0x5cq2"]
+
+[ext_resource type="Texture2D" uid="uid://bcu07w3mo4pd1" path="res://sprite 2D images/f-22-raptor-7229360_1280.png" id="1_i5rbk"]
+[ext_resource type="Script" uid="uid://d6f00xmw6cjx" path="res://sprite_2d___f_22.gd" id="2_i5rbk"]
+[ext_resource type="Texture2D" uid="uid://3s2k2jltokdn" path="res://sprite 2D images/sukhoi-su-35bm-sukhoi-su-27-sukhoi-su-34-paris-air-show-airplane-8eefbb4657e1de22ef5b28dde7ea520b.png" id="3_8jbo2"]
+[ext_resource type="PackedScene" uid="uid://4tld5tv4itql" path="res://city.tscn" id="4_rp281"]
+
+[node name="Main scene" type="Node2D"]
+
+[node name="Sprite2D - F-22" type="Sprite2D" parent="."]
+position = Vector2(187.00002, 216)
+scale = Vector2(0.10703125, 0.11709602)
+texture = ExtResource("1_i5rbk")
+script = ExtResource("2_i5rbk")
+
+[node name="Sprite2D - Buildings" parent="." instance=ExtResource("4_rp281")]
+
+[node name="Sprite2D - SU-35" type="Sprite2D" parent="."]
+position = Vector2(913.00006, 212)
+scale = Vector2(0.15374994, 0.13333334)
+texture = ExtResource("3_8jbo2")
+flip_h = true
